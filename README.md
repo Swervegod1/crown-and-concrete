@@ -1,3 +1,5 @@
+![CROWN & CONCRETE — CREATIVE DIRECTION  /  AI WORKFLOWS](docs/media/portfolio-cover.svg)
+
 # #ffcd70
 
 Crown & Concrete — Creative Technology Studio
